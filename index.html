@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Search App</title>
+<style>
+body {
+background-image: url("IMG-20250830-WA0100.jpg");
+background-position: center;
+background-size: cover;
+font-family: Arial, sans-serif;
+color: white;
+text-align: center;
+}
+input, button {
+padding: 10px;
+margin: 10px;
+border-radius: 5px;
+}
+.movies {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+margin-top: 20px;
+}
+.movie {
+background: #2a2a2a;
+border-radius: 10px;
+padding: 15px;
+margin: 10px;
+width: 200px;
+}
+.movie img {
+width: 100%;
+border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<h1>🎬 Movie Search App</h1>
+<input type="text" id="movieInput" placeholder="Enter movie name...">
+<button onclick="searchMovie()">Search</button>
+<div class="movies" id="movies"></div>
+<script src="script.js"></script>
+</body>
+</html>
